@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain-google-genai
+langchain
+langchain-community
+beautifulsoup4
+requests
+python-dotenv
